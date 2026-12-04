@@ -1,0 +1,6 @@
+{
+  "name": "Apex Carbon Industries",
+  "description": "Manufacturer & Supplier of Activated Carbon, Wood Charcoal & Industrial Firewood in Gujarat, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

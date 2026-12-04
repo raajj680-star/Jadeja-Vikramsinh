@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="apexBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0957A5" />
+      <stop offset="100%" stop-color="#043C78" />
+    </linearGradient>
+    <linearGradient id="apexGoldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C58E1A" />
+      <stop offset="50%" stop-color="#E5AF30" />
+      <stop offset="100%" stop-color="#F7C844" />
+    </linearGradient>
+    <linearGradient id="apexSilverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5B1C2" />
+      <stop offset="100%" stop-color="#7B8898" />
+    </linearGradient>
+  </defs>
+
+  <!-- ================= LEFT EMBLEM ICON ================= -->
+  <g transform="translate(10, 5)">
+    <!-- 1. Outer Left Blue Wing / Blade -->
+    <path
+      d="M 26 116 L 8 26 L 46 64 C 38 60 30 51 22 37 L 26 116 Z"
+      fill="url(#apexBlueGrad)"
+    />
+
+    <!-- 2. Inner Silver / Grey Arrowhead -->
+    <path
+      d="M 21 42 L 26 116 L 31 112 L 44 72 L 70 85 L 21 42 Z"
+      fill="url(#apexSilverGrad)"
+    />
+
+    <!-- 3. Golden Upward Swoop -->
+    <path
+      d="M 26 116 C 45 104 78 78 76 36 C 75 23 69 15 62 8 L 64 14 C 69 21 71 28 71 39 C 71 74 42 98 26 116 Z"
+      fill="url(#apexGoldGrad)"
+    />
+
+    <!-- 4. Golden Arrowhead at Top -->
+    <polygon
+      points="58,0 72,14 63,13 60,19"
+      fill="url(#apexGoldGrad)"
+    />
+  </g>
+
+  <!-- ================= RIGHT WORDMARK & SUBTITLE ================= -->
+  <!-- 'A' -->
+  <path
+    d="M 120 86 L 105 86 L 126 24 L 142 24 L 153 86 L 138 86 L 135 72 L 122 72 Z M 125 60 L 133 60 L 129 38 Z"
+    fill="#0858AA"
+  />
+
+  <!-- 'P' -->
+  <path
+    d="M 160 86 L 171 24 L 195 24 C 208 24 214 31 212 42 C 210 53 201 60 188 60 L 173 60 L 168 86 Z M 176 49 L 188 49 C 196 49 200 46 201 40 C 202 36 199 34 192 34 L 178 34 Z"
+    fill="#0858AA"
+  />
+
+  <!-- 'E' with Gold Top Bar -->
+  <g>
+    <!-- Base blue stem & bottom/middle arms -->
+    <path
+      d="M 222 86 L 233 24 L 256 24 L 254 33 L 239 33 L 235 48 L 251 48 L 249 57 L 233 57 L 230 76 L 258 76 L 256 86 Z"
+      fill="#0858AA"
+    />
+    <!-- Signature Slanted Gold Top Bar -->
+    <polygon
+      points="230,21 261,13 268,22 237,30"
+      fill="url(#apexGoldGrad)"
+    />
+  </g>
+
+  <!-- 'X' -->
+  <path
+    d="M 268 86 L 288 55 L 278 24 L 293 24 L 298 44 L 317 24 L 331 24 L 308 55 L 321 86 L 306 86 L 298 65 L 283 86 Z"
+    fill="#0858AA"
+  />
+
+  <!-- SUBTITLE: CARBON INDUSTRIES -->
+  <text
+    x="108"
+    y="110"
+    fill="#D6A62C"
+    font-size="20.5"
+    font-weight="800"
+    font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+    letter-spacing="7"
+  >CARBON INDUSTRIES</text>
+</svg>

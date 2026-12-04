@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 140" width="100%" height="100%">
+  <defs>
+    <linearGradient id="apexBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D509D" />
+      <stop offset="100%" stop-color="#073B78" />
+    </linearGradient>
+    <linearGradient id="apexGoldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98E1E" />
+      <stop offset="50%" stop-color="#E5A932" />
+      <stop offset="100%" stop-color="#F7C948" />
+    </linearGradient>
+    <linearGradient id="apexSilverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A6B1BD" />
+      <stop offset="100%" stop-color="#838E9B" />
+    </linearGradient>
+  </defs>
+
+  <!-- ================= LEFT EMBLEM ICON ================= -->
+  <g transform="translate(12, 10)">
+    <!-- 1. Outer Left Blue Wing / Blade -->
+    <path
+      d="M 24 118 L 6 24 L 46 64 C 37 59 29 50 20 35 L 24 118 Z"
+      fill="url(#apexBlueGrad)"
+    />
+
+    <!-- 2. Inner Silver / Grey Arrowhead Chevron -->
+    <path
+      d="M 19 40 L 24 118 L 29 114 L 42 72 L 68 85 L 19 40 Z"
+      fill="url(#apexSilverGrad)"
+    />
+
+    <!-- 3. Golden Upward Dynamic Swoop -->
+    <path
+      d="M 24 118 C 44 105 76 79 74 36 C 73 23 67 15 60 7 L 62 13 C 67 20 69 27 69 38 C 69 73 40 98 24 118 Z"
+      fill="url(#apexGoldGrad)"
+    />
+
+    <!-- 4. Golden Arrowhead at Top -->
+    <polygon
+      points="56,0 70,14 61,13 58,19"
+      fill="url(#apexGoldGrad)"
+    />
+  </g>
+
+  <!-- ================= RIGHT WORDMARK & SUBTITLE (Slanted Group) ================= -->
+  <g transform="translate(100, 0)">
+    <!-- 'A' -->
+    <path
+      d="M 32 90 L 16 90 L 38 24 L 56 24 L 68 90 L 51 90 L 48 75 L 34 75 Z M 37 62 L 46 62 L 42 39 Z"
+      fill="#0D509D"
+    />
+
+    <!-- 'P' -->
+    <path
+      d="M 76 90 L 89 24 L 115 24 C 129 24 135 32 133 43 C 131 55 121 62 107 62 L 91 62 L 85 90 Z M 95 50 L 107 50 C 115 50 120 47 121 41 C 122 36 118 34 111 34 L 98 34 Z"
+      fill="#0D509D"
+    />
+
+    <!-- 'E' with distinct Silver-Grey Top Bar -->
+    <g>
+      <!-- Base blue stem & bottom/middle arms -->
+      <path
+        d="M 143 90 L 155 24 L 179 24 L 177 34 L 161 34 L 157 50 L 174 50 L 172 60 L 155 60 L 151 79 L 181 79 L 179 90 Z"
+        fill="#0D509D"
+      />
+      <!-- Signature Silver/Grey Top Bar of E matching shared image -->
+      <path
+        d="M 152 23 L 188 15 L 194 24 L 158 32 Z"
+        fill="#949DA8"
+      />
+    </g>
+
+    <!-- 'X' -->
+    <path
+      d="M 193 90 L 214 57 L 204 24 L 220 24 L 226 45 L 246 24 L 262 24 L 237 57 L 251 90 L 235 90 L 226 68 L 209 90 Z"
+      fill="#0D509D"
+    />
+
+    <!-- SUBTITLE: CARBON INDUSTRIES -->
+    <text
+      x="18"
+      y="116"
+      fill="#D69E2E"
+      font-size="21"
+      font-weight="800"
+      font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+      letter-spacing="6.8"
+      font-style="italic"
+    >CARBON INDUSTRIES</text>
+  </g>
+</svg>
